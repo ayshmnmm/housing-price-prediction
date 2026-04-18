@@ -1,0 +1,11 @@
+# Data & Utilities
+pandas
+numpy
+kagglehub
+pyyaml
+
+# ML Models
+scikit-learn
+xgboost
+lightgbm
+catboost

@@ -232,3 +232,6 @@ ehthumbs_vista.db
 *.msm
 *.msp
 $RECYCLE.BIN/
+
+
+data/
