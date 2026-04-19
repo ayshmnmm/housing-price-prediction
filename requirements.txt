@@ -3,6 +3,9 @@ pandas
 numpy
 kagglehub
 pyyaml
+matplotlib
+seaborn
+jupyterlab
 
 # ML Models
 scikit-learn
